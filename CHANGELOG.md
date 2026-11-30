@@ -35,6 +35,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [2026-11-30]
+
+Published components:
+
+- **Install surface** — `installers-v0.1.7` (GitHub Release; the MDM gate fetches a release's installer by
+  version, keeps the file already at `--out` when a run fails, exits with its documented codes, and downloads
+  cosign from 32-bit PowerShell)
+
 ### Added
 
 - **Installers** · **Fetch a release's installer by version with the MDM gate** — `auspex-verify-gate.sh
